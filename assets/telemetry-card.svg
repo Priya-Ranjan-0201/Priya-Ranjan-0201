@@ -134,12 +134,12 @@
       <!-- Total Commits -->
       <g transform="translate(0, 50)">
         <text x="0" y="12" class="label-text">TOTAL COMMITS</text>
-        <text x="0" y="34" font-size="20" fill="#39FF14" class="value-text">1180</text>
+        <text x="0" y="34" font-size="20" fill="#39FF14" class="value-text">1181</text>
       </g>
       <!-- PRs & Issues -->
       <g transform="translate(0, 100)">
         <text x="0" y="12" class="label-text">PRS &amp; ISSUES</text>
-        <text x="0" y="34" font-size="18" class="value-text">6 PRs <tspan font-size="14" fill="#8B949E">/ 4 Iss</tspan></text>
+        <text x="0" y="34" font-size="18" class="value-text">20 PRs <tspan font-size="14" fill="#8B949E">/ 4 Iss</tspan></text>
       </g>
     </g>
 
