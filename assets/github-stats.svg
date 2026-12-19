@@ -129,17 +129,17 @@
       <!-- Stars -->
       <g transform="translate(0, 0)">
         <text x="0" y="12" class="label-text">TOTAL STARS</text>
-        <text x="0" y="34" font-size="20" class="value-text">15 <tspan font-size="13" fill="#F59E0B">★</tspan></text>
+        <text x="0" y="34" font-size="20" class="value-text">16 <tspan font-size="13" fill="#F59E0B">★</tspan></text>
       </g>
       <!-- Total Commits -->
       <g transform="translate(0, 50)">
         <text x="0" y="12" class="label-text">TOTAL COMMITS</text>
-        <text x="0" y="34" font-size="20" fill="#39FF14" class="value-text">1311</text>
+        <text x="0" y="34" font-size="20" fill="#39FF14" class="value-text">1316</text>
       </g>
       <!-- PRs & Issues -->
       <g transform="translate(0, 100)">
         <text x="0" y="12" class="label-text">PRS &amp; ISSUES</text>
-        <text x="0" y="34" font-size="18" class="value-text">23 PRs <tspan font-size="14" fill="#8B949E">/ 4 Iss</tspan></text>
+        <text x="0" y="34" font-size="18" class="value-text">24 PRs <tspan font-size="14" fill="#8B949E">/ 4 Iss</tspan></text>
       </g>
     </g>
 
@@ -147,7 +147,7 @@
     <line x1="20" y1="205" x2="300" y2="205" stroke="#1E293B" stroke-width="1"/>
     <g transform="translate(20, 222)">
       <text x="0" y="12" class="label-text">CONTRIBUTED TO</text>
-      <text x="0" y="32" font-size="16" class="value-text">19 Repositories</text>
+      <text x="0" y="32" font-size="16" class="value-text">20 Repositories</text>
       <text x="175" y="32" font-family="'SF Mono', Consolas, monospace" font-size="10" font-weight="700" fill="#10B981">100% AUDITED</text>
     </g>
   </g>
@@ -213,11 +213,11 @@
         <clipPath id="langBarClip">
           <rect x="0" y="0" width="234" height="6" rx="3"/>
         </clipPath>
-        <rect x="0.0" y="0" width="124.3" height="6" fill="#22C55E"/>
-<rect x="124.3" y="0" width="95.3" height="6" fill="#39FF14"/>
-<rect x="219.6" y="0" width="12.8" height="6" fill="#F7DF1E"/>
-<rect x="232.4" y="0" width="3.6" height="6" fill="#563D7C"/>
-<rect x="236.0" y="0" width="2.4" height="6" fill="#E34C26"/>
+        <rect x="0.0" y="0" width="125.7" height="6" fill="#22C55E"/>
+<rect x="125.7" y="0" width="78.5" height="6" fill="#39FF14"/>
+<rect x="204.2" y="0" width="11.8" height="6" fill="#39FF14"/>
+<rect x="216.0" y="0" width="10.5" height="6" fill="#F7DF1E"/>
+<rect x="226.6" y="0" width="6.5" height="6" fill="#39FF14"/>
       </g>
     </g>
 
@@ -227,35 +227,35 @@
         <g transform="translate(0, 0)">
           <circle cx="5" cy="5" r="4" fill="#22C55E"/>
           <text x="14" y="8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" fill="#CBD5E1">Python</text>
-          <text x="88" y="8" font-family="'SF Mono', Consolas, monospace" font-size="9.5" fill="#8B949E">51.8%</text>
+          <text x="88" y="8" font-family="'SF Mono', Consolas, monospace" font-size="9.5" fill="#8B949E">52.4%</text>
         </g>
         
 
         <g transform="translate(125, 0)">
           <circle cx="5" cy="5" r="4" fill="#39FF14"/>
           <text x="14" y="8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" fill="#CBD5E1">TypeScript</text>
-          <text x="88" y="8" font-family="'SF Mono', Consolas, monospace" font-size="9.5" fill="#8B949E">39.7%</text>
+          <text x="88" y="8" font-family="'SF Mono', Consolas, monospace" font-size="9.5" fill="#8B949E">32.7%</text>
         </g>
         
 
         <g transform="translate(0, 22)">
-          <circle cx="5" cy="5" r="4" fill="#F7DF1E"/>
-          <text x="14" y="8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" fill="#CBD5E1">JavaScript</text>
-          <text x="88" y="8" font-family="'SF Mono', Consolas, monospace" font-size="9.5" fill="#8B949E">5.3%</text>
+          <circle cx="5" cy="5" r="4" fill="#39FF14"/>
+          <text x="14" y="8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" fill="#CBD5E1">Swift</text>
+          <text x="88" y="8" font-family="'SF Mono', Consolas, monospace" font-size="9.5" fill="#8B949E">4.9%</text>
         </g>
         
 
         <g transform="translate(125, 22)">
-          <circle cx="5" cy="5" r="4" fill="#563D7C"/>
-          <text x="14" y="8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" fill="#CBD5E1">CSS</text>
-          <text x="88" y="8" font-family="'SF Mono', Consolas, monospace" font-size="9.5" fill="#8B949E">1.5%</text>
+          <circle cx="5" cy="5" r="4" fill="#F7DF1E"/>
+          <text x="14" y="8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" fill="#CBD5E1">JavaScript</text>
+          <text x="88" y="8" font-family="'SF Mono', Consolas, monospace" font-size="9.5" fill="#8B949E">4.4%</text>
         </g>
         
 
         <g transform="translate(0, 44)">
-          <circle cx="5" cy="5" r="4" fill="#E34C26"/>
-          <text x="14" y="8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" fill="#CBD5E1">HTML</text>
-          <text x="88" y="8" font-family="'SF Mono', Consolas, monospace" font-size="9.5" fill="#8B949E">1.0%</text>
+          <circle cx="5" cy="5" r="4" fill="#39FF14"/>
+          <text x="14" y="8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" fill="#CBD5E1">Rust</text>
+          <text x="88" y="8" font-family="'SF Mono', Consolas, monospace" font-size="9.5" fill="#8B949E">2.7%</text>
         </g>
         
     </g>
