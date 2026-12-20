@@ -129,12 +129,12 @@
       <!-- Stars -->
       <g transform="translate(0, 0)">
         <text x="0" y="12" class="label-text">TOTAL STARS</text>
-        <text x="0" y="34" font-size="20" class="value-text">16 <tspan font-size="13" fill="#F59E0B">★</tspan></text>
+        <text x="0" y="34" font-size="20" class="value-text">17 <tspan font-size="13" fill="#F59E0B">★</tspan></text>
       </g>
       <!-- Total Commits -->
       <g transform="translate(0, 50)">
         <text x="0" y="12" class="label-text">TOTAL COMMITS</text>
-        <text x="0" y="34" font-size="20" fill="#39FF14" class="value-text">1346</text>
+        <text x="0" y="34" font-size="20" fill="#39FF14" class="value-text">1347</text>
       </g>
       <!-- PRs & Issues -->
       <g transform="translate(0, 100)">
