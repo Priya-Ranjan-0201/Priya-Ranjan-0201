@@ -134,12 +134,12 @@
       <!-- Total Commits -->
       <g transform="translate(0, 50)">
         <text x="0" y="12" class="label-text">TOTAL COMMITS</text>
-        <text x="0" y="34" font-size="20" fill="#39FF14" class="value-text">1338</text>
+        <text x="0" y="34" font-size="20" fill="#39FF14" class="value-text">1346</text>
       </g>
       <!-- PRs & Issues -->
       <g transform="translate(0, 100)">
         <text x="0" y="12" class="label-text">PRS &amp; ISSUES</text>
-        <text x="0" y="34" font-size="18" class="value-text">24 PRs <tspan font-size="14" fill="#8B949E">/ 4 Iss</tspan></text>
+        <text x="0" y="34" font-size="18" class="value-text">44 PRs <tspan font-size="14" fill="#8B949E">/ 4 Iss</tspan></text>
       </g>
     </g>
 
@@ -213,11 +213,11 @@
         <clipPath id="langBarClip">
           <rect x="0" y="0" width="234" height="6" rx="3"/>
         </clipPath>
-        <rect x="0.0" y="0" width="125.7" height="6" fill="#22C55E"/>
-<rect x="125.7" y="0" width="78.5" height="6" fill="#39FF14"/>
-<rect x="204.2" y="0" width="11.8" height="6" fill="#39FF14"/>
-<rect x="216.0" y="0" width="10.5" height="6" fill="#F7DF1E"/>
-<rect x="226.6" y="0" width="6.5" height="6" fill="#39FF14"/>
+        <rect x="0.0" y="0" width="113.4" height="6" fill="#22C55E"/>
+<rect x="113.4" y="0" width="86.7" height="6" fill="#39FF14"/>
+<rect x="200.1" y="0" width="31.9" height="6" fill="#F7DF1E"/>
+<rect x="232.0" y="0" width="3.9" height="6" fill="#563D7C"/>
+<rect x="235.9" y="0" width="2.5" height="6" fill="#E34C26"/>
       </g>
     </g>
 
@@ -227,35 +227,35 @@
         <g transform="translate(0, 0)">
           <circle cx="5" cy="5" r="4" fill="#22C55E"/>
           <text x="14" y="8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" fill="#CBD5E1">Python</text>
-          <text x="88" y="8" font-family="'SF Mono', Consolas, monospace" font-size="9.5" fill="#8B949E">52.4%</text>
+          <text x="88" y="8" font-family="'SF Mono', Consolas, monospace" font-size="9.5" fill="#8B949E">47.2%</text>
         </g>
         
 
         <g transform="translate(125, 0)">
           <circle cx="5" cy="5" r="4" fill="#39FF14"/>
           <text x="14" y="8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" fill="#CBD5E1">TypeScript</text>
-          <text x="88" y="8" font-family="'SF Mono', Consolas, monospace" font-size="9.5" fill="#8B949E">32.7%</text>
+          <text x="88" y="8" font-family="'SF Mono', Consolas, monospace" font-size="9.5" fill="#8B949E">36.1%</text>
         </g>
         
 
         <g transform="translate(0, 22)">
-          <circle cx="5" cy="5" r="4" fill="#39FF14"/>
-          <text x="14" y="8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" fill="#CBD5E1">Swift</text>
-          <text x="88" y="8" font-family="'SF Mono', Consolas, monospace" font-size="9.5" fill="#8B949E">4.9%</text>
+          <circle cx="5" cy="5" r="4" fill="#F7DF1E"/>
+          <text x="14" y="8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" fill="#CBD5E1">JavaScript</text>
+          <text x="88" y="8" font-family="'SF Mono', Consolas, monospace" font-size="9.5" fill="#8B949E">13.3%</text>
         </g>
         
 
         <g transform="translate(125, 22)">
-          <circle cx="5" cy="5" r="4" fill="#F7DF1E"/>
-          <text x="14" y="8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" fill="#CBD5E1">JavaScript</text>
-          <text x="88" y="8" font-family="'SF Mono', Consolas, monospace" font-size="9.5" fill="#8B949E">4.4%</text>
+          <circle cx="5" cy="5" r="4" fill="#563D7C"/>
+          <text x="14" y="8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" fill="#CBD5E1">CSS</text>
+          <text x="88" y="8" font-family="'SF Mono', Consolas, monospace" font-size="9.5" fill="#8B949E">1.6%</text>
         </g>
         
 
         <g transform="translate(0, 44)">
-          <circle cx="5" cy="5" r="4" fill="#39FF14"/>
-          <text x="14" y="8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" fill="#CBD5E1">Rust</text>
-          <text x="88" y="8" font-family="'SF Mono', Consolas, monospace" font-size="9.5" fill="#8B949E">2.7%</text>
+          <circle cx="5" cy="5" r="4" fill="#E34C26"/>
+          <text x="14" y="8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" fill="#CBD5E1">HTML</text>
+          <text x="88" y="8" font-family="'SF Mono', Consolas, monospace" font-size="9.5" fill="#8B949E">1.0%</text>
         </g>
         
     </g>
