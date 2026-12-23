@@ -134,12 +134,12 @@
       <!-- Total Commits -->
       <g transform="translate(0, 50)">
         <text x="0" y="12" class="label-text">TOTAL COMMITS</text>
-        <text x="0" y="34" font-size="20" fill="#39FF14" class="value-text">1452</text>
+        <text x="0" y="34" font-size="20" fill="#39FF14" class="value-text">1462</text>
       </g>
       <!-- PRs & Issues -->
       <g transform="translate(0, 100)">
         <text x="0" y="12" class="label-text">PRS &amp; ISSUES</text>
-        <text x="0" y="34" font-size="18" class="value-text">50 PRs <tspan font-size="14" fill="#8B949E">/ 14 Iss</tspan></text>
+        <text x="0" y="34" font-size="18" class="value-text">54 PRs <tspan font-size="14" fill="#8B949E">/ 4 Iss</tspan></text>
       </g>
     </g>
 
@@ -186,7 +186,7 @@
     
     <g transform="translate(20, 222)">
       <text x="0" y="12" class="label-text">TOTAL CONTRIBUTIONS</text>
-      <text x="0" y="34" font-size="20" class="value-text">288</text>
+      <text x="0" y="34" font-size="20" class="value-text">289</text>
     </g>
 
     <g transform="translate(165, 222)">
@@ -213,9 +213,9 @@
         <clipPath id="langBarClip">
           <rect x="0" y="0" width="234" height="6" rx="3"/>
         </clipPath>
-        <rect x="0.0" y="0" width="108.8" height="6" fill="#22C55E"/>
-<rect x="108.8" y="0" width="83.2" height="6" fill="#39FF14"/>
-<rect x="192.1" y="0" width="38.3" height="6" fill="#F7DF1E"/>
+        <rect x="0.0" y="0" width="108.7" height="6" fill="#22C55E"/>
+<rect x="108.7" y="0" width="83.2" height="6" fill="#39FF14"/>
+<rect x="191.9" y="0" width="38.5" height="6" fill="#F7DF1E"/>
 <rect x="230.4" y="0" width="4.1" height="6" fill="#E34C26"/>
 <rect x="234.5" y="0" width="4.0" height="6" fill="#563D7C"/>
       </g>
@@ -241,7 +241,7 @@
         <g transform="translate(0, 22)">
           <circle cx="5" cy="5" r="4" fill="#F7DF1E"/>
           <text x="14" y="8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" fill="#CBD5E1">JavaScript</text>
-          <text x="88" y="8" font-family="'SF Mono', Consolas, monospace" font-size="9.5" fill="#8B949E">16.0%</text>
+          <text x="88" y="8" font-family="'SF Mono', Consolas, monospace" font-size="9.5" fill="#8B949E">16.1%</text>
         </g>
         
 
