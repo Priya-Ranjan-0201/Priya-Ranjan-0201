@@ -134,12 +134,12 @@
       <!-- Total Commits -->
       <g transform="translate(0, 50)">
         <text x="0" y="12" class="label-text">TOTAL COMMITS</text>
-        <text x="0" y="34" font-size="20" fill="#39FF14" class="value-text">1527</text>
+        <text x="0" y="34" font-size="20" fill="#39FF14" class="value-text">1541</text>
       </g>
       <!-- PRs & Issues -->
       <g transform="translate(0, 100)">
         <text x="0" y="12" class="label-text">PRS &amp; ISSUES</text>
-        <text x="0" y="34" font-size="18" class="value-text">68 PRs <tspan font-size="14" fill="#8B949E">/ 4 Iss</tspan></text>
+        <text x="0" y="34" font-size="18" class="value-text">72 PRs <tspan font-size="14" fill="#8B949E">/ 4 Iss</tspan></text>
       </g>
     </g>
 
@@ -186,7 +186,7 @@
     
     <g transform="translate(20, 222)">
       <text x="0" y="12" class="label-text">TOTAL CONTRIBUTIONS</text>
-      <text x="0" y="34" font-size="20" class="value-text">300</text>
+      <text x="0" y="34" font-size="20" class="value-text">301</text>
     </g>
 
     <g transform="translate(165, 222)">
@@ -213,11 +213,11 @@
         <clipPath id="langBarClip">
           <rect x="0" y="0" width="234" height="6" rx="3"/>
         </clipPath>
-        <rect x="0.0" y="0" width="108.1" height="6" fill="#22C55E"/>
-<rect x="108.1" y="0" width="82.7" height="6" fill="#39FF14"/>
-<rect x="190.8" y="0" width="39.6" height="6" fill="#F7DF1E"/>
-<rect x="230.5" y="0" width="4.1" height="6" fill="#E34C26"/>
-<rect x="234.6" y="0" width="3.9" height="6" fill="#563D7C"/>
+        <rect x="0.0" y="0" width="108.6" height="6" fill="#22C55E"/>
+<rect x="108.6" y="0" width="81.9" height="6" fill="#39FF14"/>
+<rect x="190.5" y="0" width="39.6" height="6" fill="#F7DF1E"/>
+<rect x="230.1" y="0" width="4.4" height="6" fill="#E34C26"/>
+<rect x="234.4" y="0" width="4.1" height="6" fill="#563D7C"/>
       </g>
     </g>
 
@@ -227,14 +227,14 @@
         <g transform="translate(0, 0)">
           <circle cx="5" cy="5" r="4" fill="#22C55E"/>
           <text x="14" y="8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" fill="#CBD5E1">Python</text>
-          <text x="88" y="8" font-family="'SF Mono', Consolas, monospace" font-size="9.5" fill="#8B949E">45.1%</text>
+          <text x="88" y="8" font-family="'SF Mono', Consolas, monospace" font-size="9.5" fill="#8B949E">45.3%</text>
         </g>
         
 
         <g transform="translate(125, 0)">
           <circle cx="5" cy="5" r="4" fill="#39FF14"/>
           <text x="14" y="8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" fill="#CBD5E1">TypeScript</text>
-          <text x="88" y="8" font-family="'SF Mono', Consolas, monospace" font-size="9.5" fill="#8B949E">34.5%</text>
+          <text x="88" y="8" font-family="'SF Mono', Consolas, monospace" font-size="9.5" fill="#8B949E">34.1%</text>
         </g>
         
 
@@ -248,14 +248,14 @@
         <g transform="translate(125, 22)">
           <circle cx="5" cy="5" r="4" fill="#E34C26"/>
           <text x="14" y="8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" fill="#CBD5E1">HTML</text>
-          <text x="88" y="8" font-family="'SF Mono', Consolas, monospace" font-size="9.5" fill="#8B949E">1.7%</text>
+          <text x="88" y="8" font-family="'SF Mono', Consolas, monospace" font-size="9.5" fill="#8B949E">1.8%</text>
         </g>
         
 
         <g transform="translate(0, 44)">
           <circle cx="5" cy="5" r="4" fill="#563D7C"/>
           <text x="14" y="8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" fill="#CBD5E1">CSS</text>
-          <text x="88" y="8" font-family="'SF Mono', Consolas, monospace" font-size="9.5" fill="#8B949E">1.6%</text>
+          <text x="88" y="8" font-family="'SF Mono', Consolas, monospace" font-size="9.5" fill="#8B949E">1.7%</text>
         </g>
         
     </g>
